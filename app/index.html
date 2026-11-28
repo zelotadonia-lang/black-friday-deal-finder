@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Friday Ledger — 36 real Black Friday 2026 deals, each price checked by hand on 28 November 2026. Search, filter and sort by the deepest cut.">
+<title>The Friday Ledger — Real Black Friday Deals, Checked Today</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#deal-grid">Skip to the deals</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="dateline">Friday 28 November 2026 · Black Friday · Prices checked today</p>
+    <h1>The Friday Ledger</h1>
+    <p class="tagline">Every price on this page was read by hand today — at the store, or in a deals source that names the store. No inflated “was” prices, no guesses. When a cut is only routine, the ledger says so.</p>
+    <div class="stats" id="stats" aria-label="Deal summary"></div>
+  </div>
+</header>
+
+<main>
+  <section class="toolbar" aria-label="Find a deal">
+    <div class="toolbar-row">
+      <div class="field field-search">
+        <label for="search">Search deals</label>
+        <input id="search" name="search" type="search" autocomplete="off" spellcheck="false" placeholder="Try “AirPods”, “LEGO”, “OLED”…">
+      </div>
+      <div class="field">
+        <label for="store-filter">Store</label>
+        <select id="store-filter" name="store">
+          <option value="All">All stores</option>
+          <option>Amazon</option>
+          <option>Best Buy</option>
+          <option>Walmart</option>
+          <option>Target</option>
+          <option>Dell</option>
+          <option>Nike</option>
+          <option>adidas</option>
+          <option>Sephora</option>
+          <option>Ulta</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="discount-filter">Discount at least</label>
+        <select id="discount-filter" name="discount">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sort">Sort by</label>
+        <select id="sort" name="sort">
+          <option value="pct">Biggest % off</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="price">Lowest price</option>
+          <option value="new-lows">New lows first</option>
+        </select>
+      </div>
+    </div>
+    <div class="toolbar-row toolbar-row-2">
+      <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+      <label class="toggle">
+        <input type="checkbox" id="new-lows-only">
+        <span>New lows only</span>
+      </label>
+      <button type="button" class="clear" id="clear-filters">Clear all filters</button>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section aria-label="Deals">
+    <div class="deal-grid" id="deal-grid"></div>
+  </section>
+
+  <section class="method" aria-label="How the prices were checked">
+    <h2>How the ledger checks a price</h2>
+    <p>Each deal was found and checked on 28 November 2026. The sale price and the usual price were read at the store itself, or in a deals source that names the store and both prices — the source is linked on every card, so you can re-check it. The discount is worked out from those two prices, never taken on trust.</p>
+    <p>Each card carries a verdict. <strong>New low</strong> means the cheapest that product has ever sold for, as far as the sources show. <strong>Strong deal</strong> means a genuine cut worth acting on. <strong>Routine sale</strong> means the price is real but ordinary for Black Friday — the same cut returns every year. Where a store’s “usual” price is its own comparable value rather than a proven selling price, the card says so.</p>
+    <p>Prices move during Black Friday weekend and stock runs out. Check the store link before you buy — it opens the product at that store. This page makes no money from the links; there are no affiliate tags on them.</p>
+  </section>
+</main>
+
+<footer>
+  <p>The Friday Ledger · Black Friday 2026 · 36 deals, checked 28 November 2026 · Prices in USD before tax.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
